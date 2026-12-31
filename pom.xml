@@ -120,13 +120,14 @@
 	 <distributionManagement>
     <snapshotRepository>
         <id>maven-snapshots</id>
-		<url>http://localhost:8081/repository/maven-snapshots/</url>
+		<url>http://localhost:8081/repository/maven-releases/</url>
+		
        
     </snapshotRepository>
 
     <repository>
         <id>maven-releases</id>
-         <url>http://localhost:8081/repository/maven-releases/</url>
+         <url>http://localhost:8081/repository/maven-snapshots/</url>
     </repository>
 </distributionManagement>
 
